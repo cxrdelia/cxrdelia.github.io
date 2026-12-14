@@ -95,7 +95,7 @@ header,
 main,
 footer {
     width: 100%;
-    max-width: 750px;
+    max-width: 1500px;
 }
 
 header,
@@ -138,7 +138,7 @@ header h1 {
     text-decoration: none;
     font-family: "Bebas Neue", sans-serif;
     font-weight: 600;
-    font-size: 0.95rem;
+    font-size: 1.2rem;
     transition: color 0.2s ease;
 }
 
@@ -160,14 +160,14 @@ h1 {
 h2 {
     font-size: 1.5rem;
     color: #111827;
-    margin-bottom: 1rem;
-    border-bottom: 2px solid #f3f4f6;
+    margin-bottom: 0.5rem;
     padding-bottom: 0.5rem;
 }
 
 p {
     margin-bottom: 1rem;
     color: #4b5563;
+    text-wrap: pretty;
 }
 
 .editorial-title {
@@ -191,7 +191,7 @@ p {
 
   transform: scaleY(1.5);
   transform-origin: left;
-
+  
   color: #063586;
   text-transform: uppercase;
 
@@ -200,8 +200,8 @@ p {
 
 .editorial-caption {
   font-family: "Bebas Neue", sans-serif;
-  font-weight: 500;
-  font-size: 1rem;
+  font-weight: 600;
+  font-size: 1.2rem;
 
   transform-origin: left;
 
@@ -315,6 +315,7 @@ p {
 
 footer {
     text-align: center;
+    margin: auto;
     color: #9ca;
     font-size: 0.85rem;
     padding: 1.5rem;
